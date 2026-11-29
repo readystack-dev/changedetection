@@ -6,13 +6,13 @@
 
 # changedetection.io: ReadyStack build kit
 
-The offline build kit for the Docker image `readystack/changedetection:0.70.4-CE-ubuntu24.04-r2`. It holds what the image is built from (upstream source, base images, toolchain, pinned dependencies) and the documents, so the image can be rebuilt with no network access (`docker build --network=none`).
+The offline build kit for the Docker image `readystack/changedetection:0.70.4-CE-ubuntu24.04-r3`. It holds what the image is built from (upstream source, base images, toolchain, pinned dependencies) and the documents, so the image can be rebuilt with no network access (`docker build --network=none`).
 
-- Release: [0.70.4-CE-ubuntu24.04-r2](https://github.com/readystack-dev/changedetection/releases/tag/0.70.4-CE-ubuntu24.04-r2)
-- Image: [`docker.io/readystack/changedetection:0.70.4-CE-ubuntu24.04-r2`](https://hub.docker.com/r/readystack/changedetection/tags), manifest digest `sha256:779b99996967cfecfb493af1464d6feb2ab966155ec47dbaeef103579a342ad2`
+- Release: [0.70.4-CE-ubuntu24.04-r3](https://github.com/readystack-dev/changedetection/releases/tag/0.70.4-CE-ubuntu24.04-r3)
+- Image: [`docker.io/readystack/changedetection:0.70.4-CE-ubuntu24.04-r3`](https://hub.docker.com/r/readystack/changedetection/tags), manifest digest `sha256:65f5097d480d4b23ac3bc727a48581928e7a529c77ff70cb5ef7e13fc6a0a1c7`
 - Product page: https://readystack.dev/products/changedetection
 - Source and build recipe: https://readystack.dev/products/changedetection/recipe
-- Build trail: https://readystack.dev/products/changedetection/trail/0.70.4-CE-ubuntu24.04-r2
+- Build trail: https://readystack.dev/products/changedetection/trail/0.70.4-CE-ubuntu24.04-r3
 - Defects: this repository's Issues (defects recorded from 25 November 2026 on) and https://readystack.dev/defects.html?product=changedetection
 
 ## The image
@@ -31,12 +31,12 @@ From the upstream project's own description: https://github.com/dgtlmoon/changed
 
 ## This release
 
-- Docker Scout policy grade at release: **A** (94%), graded 2026-11-25 with `docker scout policy` (CLI 1.26.0, docker-default configuration).
+- Docker Scout policy grade at release: **A** (94%), graded 2026-11-29 with `docker scout policy` (CLI 1.26.0, docker-default configuration).
   - Docker Scout counts 120 packages with copyleft licences (EPL, GPL, LGPL, MPL), 116 of them operating-system packages (it counts only packages whose licence it can read; the SBOM lists every component).
 - Signed with ReadyStack's release key (fingerprint `04daa92344a52dbc`): https://readystack.dev/keys/cosign.pub.
 - Runs as a non-root user (`changedetection`).
 - Attestations on the image: an SPDX SBOM and SLSA provenance v1.
-- Rebuilt from this kit with network egress blocked on 2026-11-25; the rebuilt image digest is the published one.
+- Rebuilt from this kit with network egress blocked on 2026-11-28; the rebuilt image digest is the published one.
 - Base: Ubuntu 24.04.
 
 The current grade, measured again every day, is on https://readystack.dev/products/changedetection.
@@ -45,7 +45,7 @@ changedetection.io is distributed under its upstream licence (Apache-2.0); the k
 
 ## Download
 
-From the [0.70.4-CE-ubuntu24.04-r2 release](https://github.com/readystack-dev/changedetection/releases/tag/0.70.4-CE-ubuntu24.04-r2): `ReadyStack-changedetection-0.70.4-CE-ubuntu24.04-r2.tar.gz` (416.0 MB), SHA-256 `3dfd003ecc1a2baa4543aada5d39e0722d5675679e1a68217f906e0f2576eb84`.
+From the [0.70.4-CE-ubuntu24.04-r3 release](https://github.com/readystack-dev/changedetection/releases/tag/0.70.4-CE-ubuntu24.04-r3): `ReadyStack-changedetection-0.70.4-CE-ubuntu24.04-r3.tar.gz` (416.0 MB), SHA-256 `4211ba29ca9a1ff2f19cfd30ae54e2f622e30e1c5b6d58fae4a0b390a5cb4159`.
 
 ```sh
 sha256sum --check --ignore-missing SHA256SUMS
@@ -57,18 +57,18 @@ The rebuild statement is signed with the ReadyStack release key. Check the signa
 
 ```sh
 cosign verify-blob --key https://readystack.dev/keys/cosign.pub \
-  --bundle ReadyStack-changedetection-0.70.4-CE-ubuntu24.04-r2.rebuild.json.sigstore ReadyStack-changedetection-0.70.4-CE-ubuntu24.04-r2.rebuild.json
+  --bundle ReadyStack-changedetection-0.70.4-CE-ubuntu24.04-r3.rebuild.json.sigstore ReadyStack-changedetection-0.70.4-CE-ubuntu24.04-r3.rebuild.json
 ```
 
 Unpack with `-p` so file modes are kept, then follow the kit's own README.md and docs/REBUILD.md:
 
 ```sh
-tar -xpzf ReadyStack-changedetection-0.70.4-CE-ubuntu24.04-r2.tar.gz
-cd 0.70.4-CE-ubuntu24.04-r2
+tar -xpzf ReadyStack-changedetection-0.70.4-CE-ubuntu24.04-r3.tar.gz
+cd 0.70.4-CE-ubuntu24.04-r3
 less README.md docs/REBUILD.md
 ```
 
-The build trail (`ReadyStack-changedetection-0.70.4-CE-ubuntu24.04-r2.trail.json`, signed the same way, and its Markdown copy) records how this release was built and checked.
+The build trail (`ReadyStack-changedetection-0.70.4-CE-ubuntu24.04-r3.trail.json`, signed the same way, and its Markdown copy) records how this release was built and checked.
 
 ## This repository
 

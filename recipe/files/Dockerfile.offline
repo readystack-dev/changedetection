@@ -5,7 +5,7 @@
 # build debs, by the same command the vendor stage ran; linked against Ubuntu's libraries (debs the scan
 # sees, apt fixes). The runtime takes /usr/local from this stage and none of the toolchain.
 FROM ubuntu:24.04@sha256:9c7f200c07e3d4a03e7249d2c16bf66a51120fb876aa2242cf31451412543289 AS cpython
-ARG SOURCE_DATE_EPOCH=1795543196
+ARG SOURCE_DATE_EPOCH=1795644303
 ENV SOURCE_DATE_EPOCH=${SOURCE_DATE_EPOCH}
 COPY vendored/python/debs/ /tmp/cpython-debs/
 COPY vendored/python/Python-3.12.16.tar.xz /tmp/Python-3.12.16.tar.xz
@@ -44,7 +44,7 @@ RUN --mount=type=bind,source=vendored/debs,target=/tmp/debs \
     ldconfig && \
     rm -rf /var/lib/apt/lists/* \
            /var/log/dpkg.log /var/log/alternatives.log /var/log/apt /var/cache/ldconfig/aux-cache /var/cache/fontconfig
-ARG SOURCE_DATE_EPOCH=1795543196
+ARG SOURCE_DATE_EPOCH=1795644303
 RUN groupadd -r changedetection && useradd -r -g changedetection -d /app -m changedetection && \
     mkdir -p /datastore && chown -R changedetection:changedetection /datastore && \
     : "${SOURCE_DATE_EPOCH:?SOURCE_DATE_EPOCH must be set for a reproducible build}" && \
@@ -57,11 +57,16 @@ COPY vendored/changedetection-src/docs/api-spec.yaml /app/docs/api-spec.yaml
 RUN mkdir -p /app/docs; pybabel compile -d /app/changedetectionio/translations; sed -i 's/^CipherString = .*/CipherString = DEFAULT@SECLEVEL=1/' /etc/ssl/openssl.cnf; python3 -c "import glob,os,shutil; ds=glob.glob('/usr/local/**/selenium/webdriver/common',recursive=True); assert ds, 'selenium webdriver/common not found'; [shutil.rmtree(os.path.join(d,x)) for d in ds for x in ('linux-x86_64','linux-arm64','macos','windows') if os.path.isdir(os.path.join(d,x))]; [os.remove(os.path.join(d,f)) for d in ds for f in os.listdir(d) if f.startswith('selenium-manager')]"; ! find /usr/local -name 'selenium-manager*' | grep -q .; rm -rf /usr/local/lib/python3.12/site-packages/pip /usr/local/lib/python3.12/site-packages/pip-*.dist-info /usr/local/bin/pip /usr/local/bin/pip3 /usr/local/bin/pip3.12; chown -R changedetection:changedetection /app /usr/local
 LABEL org.opencontainers.image.licenses="Apache-2.0"
 LABEL org.opencontainers.image.title="changedetection.io"
-LABEL org.opencontainers.image.source="https://github.com/dgtlmoon/changedetection.io"
+LABEL org.opencontainers.image.source="https://github.com/readystack-dev/changedetection"
 LABEL org.opencontainers.image.description="Self-hosted web page change monitoring and notification service"
-LABEL org.opencontainers.image.vendor="changedetection.io"
-LABEL org.opencontainers.image.version="0.70.4-CE-ubuntu24.04-r2"
+LABEL org.opencontainers.image.vendor="ReadyStack.dev"
+LABEL org.opencontainers.image.version="0.70.4-CE-ubuntu24.04-r3"
 LABEL org.opencontainers.image.revision="3316f256acc5bc01708c85da83b3ee7347c503d8"
+LABEL readystack.upstream.source="https://github.com/dgtlmoon/changedetection.io"
+LABEL org.opencontainers.image.url="https://readystack.dev/products/changedetection"
+LABEL org.opencontainers.image.documentation="https://github.com/readystack-dev/changedetection#readme"
+LABEL org.opencontainers.image.authors="ReadyStack <contact@readystack.dev>"
+LABEL readystack.upstream.vendor="changedetection.io"
 HEALTHCHECK --interval=5s --timeout=120s --start-period=15s \
   CMD curl -fsS -o /dev/null -w '%{http_code}' http://127.0.0.1:5000/worker-health || exit 1
 USER changedetection

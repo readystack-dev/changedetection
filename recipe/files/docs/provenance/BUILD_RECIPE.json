@@ -1,7 +1,7 @@
 {
   "schema": "kitforge.build_recipe.v1",
   "slug": "changedetection",
-  "image": "readystack/changedetection:0.70.4-CE-ubuntu24.04-r2",
+  "image": "readystack/changedetection:0.70.4-CE-ubuntu24.04-r3",
   "build_method": "source-rebuild-python",
   "source": {
     "repo": "https://github.com/dgtlmoon/changedetection.io",
@@ -75,8 +75,8 @@
       "python3 -c \"import glob,os,shutil; ds=glob.glob('/usr/local/**/selenium/webdriver/common',recursive=True); assert ds, 'selenium webdriver/common not found'; [shutil.rmtree(os.path.join(d,x)) for d in ds for x in ('linux-x86_64','linux-arm64','macos','windows') if os.path.isdir(os.path.join(d,x))]; [os.remove(os.path.join(d,f)) for d in ds for f in os.listdir(d) if f.startswith('selenium-manager')]\"",
       "! find /usr/local -name 'selenium-manager*' | grep -q ."
     ],
-    "source_date_epoch": 1795543196,
-    "source_date_epoch_provenance": "the time release 0.70.4-CE-ubuntu24.04-r2 was cut (2026-11-24T17:59:56Z), by scripts/rerelease-agenda.py: ReadyStack dates an image by when its release was packaged (owner 2026-11-10), recorded here once and used by every rebuild of the release; it builds upstream commit 3316f256acc5, dated 2026-11-19T11:06:36Z (source.commit_epoch).",
+    "source_date_epoch": 1795644303,
+    "source_date_epoch_provenance": "the time release 0.70.4-CE-ubuntu24.04-r3 was cut (2026-11-25T22:05:03Z), by scripts/rerelease-agenda.py: ReadyStack dates an image by when its release was packaged (owner 2026-11-10), recorded here once and used by every rebuild of the release; it builds upstream commit 3316f256acc5, dated 2026-11-19T11:06:36Z (source.commit_epoch).",
     "commit": "3316f256acc5bc01708c85da83b3ee7347c503d8",
     "source_date_epoch_basis": "release-cut",
     "commit_epoch": 1795086396

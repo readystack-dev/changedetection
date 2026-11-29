@@ -16,8 +16,8 @@
     "context": ".",
     "dockerfile": "Dockerfile.offline.pinned",
     "mtime_policy": "clamp",
-    "source_date_epoch": 1795543196,
-    "tree_hash": "sha256:c0fae128dc447700d07789fb286088b8401c67a6b7760d4e2a1a3592a5965b61"
+    "source_date_epoch": 1795644303,
+    "tree_hash": "sha256:ce85853a2c769d49c9d022612233b65c7156e63bf2513eaf5cbc84caa4248f94"
   },
   "probe": {
     "http_path": "/worker-health",
@@ -26,8 +26,8 @@
   },
   "schema": "readystack-rebuild-bundle/v0.1",
   "subject": {
-    "config_digest": "sha256:2191e21f93d4fccf0f0e7225dbe5ab67fc9db4a761af6475097e68ac66c4ee88",
-    "image_manifest_digest": "sha256:779b99996967cfecfb493af1464d6feb2ab966155ec47dbaeef103579a342ad2",
-    "name": "docker.io/readystack/changedetection:0.70.4-CE-ubuntu24.04-r2"
+    "config_digest": "sha256:d9f0eb222367809451f3def679b25a0ac249dd768537da94b3f2f2ea89f3a6c1",
+    "image_manifest_digest": "sha256:65f5097d480d4b23ac3bc727a48581928e7a529c77ff70cb5ef7e13fc6a0a1c7",
+    "name": "docker.io/readystack/changedetection:0.70.4-CE-ubuntu24.04-r3"
   }
 }
