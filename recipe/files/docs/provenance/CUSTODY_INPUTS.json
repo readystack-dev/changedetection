@@ -2,8 +2,8 @@
   "schema": "kitforge.custody_inputs.v1",
   "slug": "changedetection",
   "repo": "https://github.com/dgtlmoon/changedetection.io",
-  "ref": "0.70.4",
-  "commit": "3316f256acc5bc01708c85da83b3ee7347c503d8",
+  "ref": "0.71.1",
+  "commit": "e193e7d75c28651065bac40070994009e6d26f0e",
   "edition": "CE",
   "ce_audit": {
     "ce_only": true,

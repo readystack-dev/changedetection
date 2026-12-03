@@ -1,9 +1,9 @@
 {
   "bases": [
     {
-      "digest": "sha256:9a04f13b3f80ef056361e30868593b1cfd2279fe19e4081cb93a90bf56819d6a",
-      "layout": "bases/ubuntu_24.04_9c7f200c07e3.oci",
-      "ref": "ubuntu:24.04@sha256:9c7f200c07e3d4a03e7249d2c16bf66a51120fb876aa2242cf31451412543289"
+      "digest": "sha256:b7521181b30c566b297c6b60a0a59124213353c05552c67c76285ffef2866486",
+      "layout": "bases/ubuntu_24.04_261d8cb462e9.oci",
+      "ref": "ubuntu:24.04@sha256:261d8cb462e9e7dba34577fd5e443220b1d9cc650157958bbab4523a5c5124e2"
     }
   ],
   "engine": {
@@ -16,8 +16,8 @@
     "context": ".",
     "dockerfile": "Dockerfile.offline.pinned",
     "mtime_policy": "clamp",
-    "source_date_epoch": 1795644303,
-    "tree_hash": "sha256:ce85853a2c769d49c9d022612233b65c7156e63bf2513eaf5cbc84caa4248f94"
+    "source_date_epoch": 1796190895,
+    "tree_hash": "sha256:49ef0acc88e2cf6122fca8e246d8a456ada0060975fb9646aaab43837ec341eb"
   },
   "probe": {
     "http_path": "/worker-health",
@@ -26,8 +26,8 @@
   },
   "schema": "readystack-rebuild-bundle/v0.1",
   "subject": {
-    "config_digest": "sha256:d9f0eb222367809451f3def679b25a0ac249dd768537da94b3f2f2ea89f3a6c1",
-    "image_manifest_digest": "sha256:65f5097d480d4b23ac3bc727a48581928e7a529c77ff70cb5ef7e13fc6a0a1c7",
-    "name": "docker.io/readystack/changedetection:0.70.4-CE-ubuntu24.04-r3"
+    "config_digest": "sha256:b276313ca1d3b02a4719af3300f7ee01651e7ee9eb2afdd558a9d16e1955ff48",
+    "image_manifest_digest": "sha256:53e685c810a21b63352812413eff17925333bac4ac31198904b14fc7d74720df",
+    "name": "docker.io/readystack/changedetection:0.71.1-CE-ubuntu24.04-r1"
   }
 }

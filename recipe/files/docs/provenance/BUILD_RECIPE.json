@@ -1,11 +1,11 @@
 {
   "schema": "kitforge.build_recipe.v1",
   "slug": "changedetection",
-  "image": "readystack/changedetection:0.70.4-CE-ubuntu24.04-r3",
+  "image": "readystack/changedetection:0.71.1-CE-ubuntu24.04-r1",
   "build_method": "source-rebuild-python",
   "source": {
     "repo": "https://github.com/dgtlmoon/changedetection.io",
-    "ref": "0.70.4",
+    "ref": "0.71.1",
     "builder_image": "ubuntu:24.04",
     "python_version": "3.12",
     "python_runtime": {
@@ -75,11 +75,11 @@
       "python3 -c \"import glob,os,shutil; ds=glob.glob('/usr/local/**/selenium/webdriver/common',recursive=True); assert ds, 'selenium webdriver/common not found'; [shutil.rmtree(os.path.join(d,x)) for d in ds for x in ('linux-x86_64','linux-arm64','macos','windows') if os.path.isdir(os.path.join(d,x))]; [os.remove(os.path.join(d,f)) for d in ds for f in os.listdir(d) if f.startswith('selenium-manager')]\"",
       "! find /usr/local -name 'selenium-manager*' | grep -q ."
     ],
-    "source_date_epoch": 1795644303,
-    "source_date_epoch_provenance": "the time release 0.70.4-CE-ubuntu24.04-r3 was cut (2026-11-25T22:05:03Z), by scripts/rerelease-agenda.py: ReadyStack dates an image by when its release was packaged (owner 2026-11-10), recorded here once and used by every rebuild of the release; it builds upstream commit 3316f256acc5, dated 2026-11-19T11:06:36Z (source.commit_epoch).",
-    "commit": "3316f256acc5bc01708c85da83b3ee7347c503d8",
+    "source_date_epoch": 1796190895,
+    "source_date_epoch_provenance": "the time release 0.71.1-CE-ubuntu24.04-r1 was cut (2026-12-02T05:54:55Z), by scripts/retarget.py: ReadyStack dates an image by when its release was packaged (owner 2026-11-10), recorded here once and used by every rebuild of the release; it builds upstream commit e193e7d75c28, dated 2026-11-30T17:52:24Z (source.commit_epoch).",
+    "commit": "e193e7d75c28651065bac40070994009e6d26f0e",
     "source_date_epoch_basis": "release-cut",
-    "commit_epoch": 1795086396
+    "commit_epoch": 1796061144
   },
   "binaries_from_source": null,
   "runtime_packages": [
