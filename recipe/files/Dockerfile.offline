@@ -5,7 +5,7 @@
 # build debs, by the same command the vendor stage ran; linked against Ubuntu's libraries (debs the scan
 # sees, apt fixes). The runtime takes /usr/local from this stage and none of the toolchain.
 FROM ubuntu:24.04@sha256:261d8cb462e9e7dba34577fd5e443220b1d9cc650157958bbab4523a5c5124e2 AS cpython
-ARG SOURCE_DATE_EPOCH=1796190895
+ARG SOURCE_DATE_EPOCH=1796335237
 ENV SOURCE_DATE_EPOCH=${SOURCE_DATE_EPOCH}
 COPY vendored/python/debs/ /tmp/cpython-debs/
 COPY vendored/python/Python-3.12.16.tar.xz /tmp/Python-3.12.16.tar.xz
@@ -44,7 +44,7 @@ RUN --mount=type=bind,source=vendored/debs,target=/tmp/debs \
     ldconfig && \
     rm -rf /var/lib/apt/lists/* \
            /var/log/dpkg.log /var/log/alternatives.log /var/log/apt /var/cache/ldconfig/aux-cache /var/cache/fontconfig
-ARG SOURCE_DATE_EPOCH=1796190895
+ARG SOURCE_DATE_EPOCH=1796335237
 RUN groupadd -r changedetection && useradd -r -g changedetection -d /app -m changedetection && \
     mkdir -p /datastore && chown -R changedetection:changedetection /datastore && \
     : "${SOURCE_DATE_EPOCH:?SOURCE_DATE_EPOCH must be set for a reproducible build}" && \
@@ -60,7 +60,7 @@ LABEL org.opencontainers.image.title="changedetection.io"
 LABEL org.opencontainers.image.source="https://github.com/readystack-dev/changedetection"
 LABEL org.opencontainers.image.description="Self-hosted web page change monitoring and notification service"
 LABEL org.opencontainers.image.vendor="ReadyStack.dev"
-LABEL org.opencontainers.image.version="0.71.1-CE-ubuntu24.04-r1"
+LABEL org.opencontainers.image.version="0.71.1-CE-ubuntu24.04-r2"
 LABEL org.opencontainers.image.revision="e193e7d75c28651065bac40070994009e6d26f0e"
 LABEL readystack.upstream.source="https://github.com/dgtlmoon/changedetection.io"
 LABEL org.opencontainers.image.url="https://readystack.dev/products/changedetection"
