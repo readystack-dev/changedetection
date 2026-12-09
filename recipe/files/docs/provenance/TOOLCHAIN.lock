@@ -21,9 +21,9 @@
       "reason": "USN-9006-1: perl-base 5.38.2-3.2ubuntu0.6 -> 5.38.2-3.2ubuntu0.7"
     },
     {
-      "min_version": "2.39-0ubuntu8.12",
+      "min_version": "2.39-0ubuntu8.13",
       "package": "libc-bin",
-      "reason": "UBUNTU-CVE-2026-84243: libc-bin 2.39-0ubuntu8.9 -> 2.39-0ubuntu8.12"
+      "reason": "UBUNTU-CVE-2026-100290, UBUNTU-CVE-2026-115819, UBUNTU-CVE-2026-121758, UBUNTU-CVE-2026-124024 \u2026: libc-bin 2.39-0ubuntu8.12 -> 2.39-0ubuntu8.13"
     },
     {
       "min_version": "2.39-0ubuntu8.12",
@@ -31,9 +31,9 @@
       "reason": "UBUNTU-CVE-2026-84243: libc6 2.39-0ubuntu8.9 -> 2.39-0ubuntu8.12"
     },
     {
-      "min_version": "2.39-0ubuntu8.12",
+      "min_version": "2.39-0ubuntu8.13",
       "package": "locales",
-      "reason": "UBUNTU-CVE-2026-84243: locales 2.39-0ubuntu8.9 -> 2.39-0ubuntu8.12"
+      "reason": "CVE-2026-136270: locales 2.39-0ubuntu8.12 -> 2.39-0ubuntu8.13"
     },
     {
       "min_version": "0.10.6-2ubuntu0.6",
@@ -46,9 +46,9 @@
       "reason": "USN-9194-1: libxrender1 1:0.9.10-1.1build1 -> 1:0.9.10-1.1ubuntu0.1"
     },
     {
-      "min_version": "2.6.1-2ubuntu0.7",
+      "min_version": "2.6.1-2ubuntu0.9",
       "package": "libexpat1",
-      "reason": "USN-9196-1: libexpat1 2.6.1-2ubuntu0.6 -> 2.6.1-2ubuntu0.7"
+      "reason": "CVE-2026-139881, CVE-2026-141595, CVE-2026-141596, UBUNTU-CVE-2026-139881 \u2026: libexpat1 2.6.1-2ubuntu0.8 -> 2.6.1-2ubuntu0.9"
     },
     {
       "min_version": "1.20.1-6ubuntu2.12",
@@ -84,10 +84,15 @@
       "min_version": "3.0.13-0ubuntu3.18",
       "package": "openssl",
       "reason": "USN-9466-1: openssl 3.0.13-0ubuntu3.17 -> 3.0.13-0ubuntu3.18"
+    },
+    {
+      "min_version": "74.2-1ubuntu3.3",
+      "package": "libicu74",
+      "reason": "CVE-2025-5222, UBUNTU-CVE-2025-5222, USN-9584-1: libicu74 74.2-1ubuntu3.2 -> 74.2-1ubuntu3.3"
     }
   ],
   "build_method": "source-rebuild-python",
-  "chain_id": 1446,
+  "chain_id": 1551,
   "dep_bumps": [],
   "expected_residuals": [],
   "images": [
@@ -192,9 +197,9 @@
       "pyppeteerstealth"
     ],
     "requirements_file": "requirements.txt",
-    "source_date_epoch": 1796335237,
+    "source_date_epoch": 1796815495,
     "source_date_epoch_basis": "release-cut",
-    "source_date_epoch_provenance": "the time release 0.71.1-CE-ubuntu24.04-r2 was cut (2026-12-03T22:00:37Z), by scripts/rerelease-agenda.py: ReadyStack dates an image by when its release was packaged (owner 2026-11-10), recorded here once and used by every rebuild of the release; it builds upstream commit e193e7d75c28, dated 2026-11-30T17:52:24Z (source.commit_epoch)."
+    "source_date_epoch_provenance": "the time release 0.71.1-CE-ubuntu24.04-r3 was cut (2026-12-09T11:24:55Z), by scripts/rerelease-agenda.py: ReadyStack dates an image by when its release was packaged (owner 2026-11-10), recorded here once and used by every rebuild of the release; it builds upstream commit e193e7d75c28, dated 2026-11-30T17:52:24Z (source.commit_epoch)."
   },
   "version": "0.71.1"
 }
