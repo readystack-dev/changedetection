@@ -1,4 +1,4 @@
-# Provenance — changedetection.io (`0.71.1-CE-ubuntu24.04-r3`)
+# Provenance — changedetection.io (`0.71.1-CE-ubuntu24.04-r4`)
 
 Every item below is copied from a record in this archive; the record is named in brackets.
 
@@ -13,24 +13,24 @@ Every item below is copied from a record in this archive; the record is named in
 
 - Method: `source-rebuild-python`; base image `ubuntu:24.04`
 - Compiled with `--network=none` from vendored source, dependencies and base images; BuildKit pinned to `moby/buildkit:v0.31.2` (shipped in `toolchain/`).
-- SOURCE_DATE_EPOCH: `1796815495` [`SOURCE_DATE_EPOCH.txt`]
+- SOURCE_DATE_EPOCH: `1797125163` [`SOURCE_DATE_EPOCH.txt`]
 - Frozen inputs: [`docs/provenance/FREEZE_MANIFEST.json`], build recipe: [`docs/provenance/BUILD_RECIPE.json`].
 
 ## Output
 
-- Published image: `readystack/changedetection:0.71.1-CE-ubuntu24.04-r3` — index digest `sha256:709bcaa7a32531a9410b66180a3a33e4f7b6c568c8ecb4906c6919b996802f00` [`docs/provenance/LOCKED_DIGEST.txt`]
-- linux/amd64 image digest `sha256:2b99c2b9dd22eebdead2f2bdd06b7c59d0f322c5eb8bbd0919623a809d95666a` — reproduced from this archive before publishing [`docs/provenance/REPRO_VERIFICATION.json`].
+- Published image: `readystack/changedetection:0.71.1-CE-ubuntu24.04-r4` — index digest `sha256:90b5b620465aa6460c2cb1c852a519d8afad4548cad68072340cc34d64568461` [`docs/provenance/LOCKED_DIGEST.txt`]
+- linux/amd64 image digest `sha256:4c0cce73c01725998198ee056aad7ad690129d50a9f1498c3000d59d43d93040` — reproduced from this archive before publishing [`docs/provenance/REPRO_VERIFICATION.json`].
 
 ## Attestations and signature
 
 - SBOM + SLSA provenance attached to the image: attached: an SPDX SBOM and SLSA v1 provenance [`docs/provenance/SCOUT_VERDICT.json`]
-- cosign signature by the ReadyStack release key: verified before publishing. Check it: `cosign verify --key https://readystack.dev/keys/cosign.pub readystack/changedetection:0.71.1-CE-ubuntu24.04-r3`
+- cosign signature by the ReadyStack release key: verified before publishing. Check it: `cosign verify --key https://readystack.dev/keys/cosign.pub readystack/changedetection:0.71.1-CE-ubuntu24.04-r4`
 
 ## Pinned inputs, and why
 
-- 34 pinned inputs, each with where it came from, why this one, how it was checked and when it was decided: `docs/PINS.md` [`docs/provenance/PINS.json`] (upstream source 2, base and build images 2, image digests 1, language runtimes and toolchains 1, dependency versions readystack sets 21, pins in the kit's dockerfiles 3, readystack's build engine 2, dependencies upstream chose 2).
+- 35 pinned inputs, each with where it came from, why this one, how it was checked and when it was decided: `docs/PINS.md` [`docs/provenance/PINS.json`] (upstream source 2, base and build images 2, image digests 1, language runtimes and toolchains 1, dependency versions readystack sets 22, pins in the kit's dockerfiles 3, readystack's build engine 2, dependencies upstream chose 2).
 
 ## Build trail
 
-- How this release passed through the ReadyStack harness, record by record (every chain, drive, stage, review round, defect and check, each naming the record it is copied from): `ReadyStack-changedetection-0.71.1-CE-ubuntu24.04-r3.trail.json`, published beside this archive and signed with the release key (`ReadyStack-changedetection-0.71.1-CE-ubuntu24.04-r3.trail.json.sigstore`), and readable at https://readystack.dev/products/changedetection/trail/0.71.1-CE-ubuntu24.04-r3.
+- How this release passed through the ReadyStack harness, record by record (every chain, drive, stage, review round, defect and check, each naming the record it is copied from): `ReadyStack-changedetection-0.71.1-CE-ubuntu24.04-r4.trail.json`, published beside this archive and signed with the release key (`ReadyStack-changedetection-0.71.1-CE-ubuntu24.04-r4.trail.json.sigstore`), and readable at https://readystack.dev/products/changedetection/trail/0.71.1-CE-ubuntu24.04-r4.
 
